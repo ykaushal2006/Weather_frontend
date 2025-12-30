@@ -1,0 +1,99 @@
+<html>
+    <head>
+        <title>Weather Application</title>
+        <meta charset="UTF-8">
+        <link rel="stylesheet" href="style.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/weather-icons/2.0.10/css/weather-icons.min.css">
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    </head>
+    <body>
+        <div class="container">
+            <div class="search-bar">
+                <input type="text" placeholder="Search City">
+                <button type="submit"><i class="fa-solid fa-magnifying-glass"></i></button>
+            </div>
+            <div class="weather">
+                <div class="location">
+                    <div class="city">
+                        <i class="fa-solid fa-location-dot"></i>
+                        <p>City</p>
+                    </div>
+                    <div class="date"></div>
+                </div>
+                <div class="weather-img">
+                    <div class="weather-icon">
+                        <i class="wi wi-day-sunny"></i>
+                    </div>
+                    <div class="weather-descr">
+                        <p id="temp"></p>
+                        <p id="cloud"></p>
+                    </div>
+                </div>
+                <div class="other-specs">
+                    <div class="humidity">
+                        <div class="icon"><i class="fa-solid fa-droplet"></i></div>
+                        <div class="name">                          
+                            <p>Humidity</p>
+                            <p id="humipercent"></p>
+                        </div>
+                        <div class="percent"></div>
+                    </div>
+                    <div class="wind">
+                        <div class="icon"><i class="fa-solid fa-wind"></i></div>                    
+                        <div class="name">
+                            <p>Wind Speed</p>
+                            <p id="speed"></p>
+                        </div>
+                    </div>
+                </div>
+                <div class="sevendays">
+                    
+                    <div class="days">
+                        <h5 class="weekdate">Aug 09</h5>
+                        <div class="days-icon">
+                            <i class="wi wi-day-sunny"></i>
+                        </div>
+                        <p class="temp">28</p>
+                    </div>
+                    <div class="days">
+                        <h5 class="weekdate">Aug 09</h5>
+                        <div class="days-icon">
+                            <i class="wi wi-rain"></i>
+                        </div>
+                        <p class="temp">28</p>
+                    </div>
+                    <div class="days">
+                        <h5 class="weekdate">Aug 09</h5>
+                        <div class="days-icon">
+                            <i class="wi wi-thunderstorm"></i>
+                        </div>
+                        <p class="temp">28</p>
+                    </div>
+                    <div class="days">
+                        <h5 class="weekdate">Aug 09</h5>
+                        <div class="days-icon">
+                            <i class="wi wi-snow"></i>
+                        </div>
+                        <p class="temp">28</p>
+                    </div>
+                    <div class="days">
+                        <h5 class="weekdate">Aug 09</h5>
+                        <div class="days-icon">
+                            <i class="wi wi-day-cloudy"></i>
+                        </div>
+                        <p class="temp">28</p>
+                    </div>
+                    <div class="days">
+                        <h5 class="weekdate">Aug 09</h5>
+                        <div class="days-icon">
+                            <i class="wi wi-cloud"></i>
+                        </div>
+                        <p class="temp">28</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <script src="jav.js"></script>
+        <script src="wethcodes.js"></script>
+    </body>
+</html>
